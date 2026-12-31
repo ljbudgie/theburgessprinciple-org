@@ -1,3 +1,3 @@
 # theburgessprinciple-org
 
-Named-decision scoping page for [theburgessprinciple.org](https://theburgessprinciple.org), served by GitHub Pages from the `main` branch root.
+Public page for [theburgessprinciple.org](http://theburgessprinciple.org), served by GitHub Pages from the `main` branch root. It points to the free Derived-Data Fidelity self-test and the registered certification tiers.
